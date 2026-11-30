@@ -41,10 +41,10 @@
 
 <!--START_SECTION:activity-->
 - 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- ❗ Opened issue [#1050](https://github.com/libracoder/kiri/issues/1050) in [libracoder/kiri](https://github.com/libracoder/kiri)
+- ❗ Opened issue [#1049](https://github.com/libracoder/kiri/issues/1049) in [libracoder/kiri](https://github.com/libracoder/kiri)
+- 💪 Opened PR [#563](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - ⭐ Starred [rsaturns/backuparr](https://github.com/rsaturns/backuparr)
-- 💪 Opened PR [#562](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 💪 Opened PR [#561](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 💪 Opened PR [#559](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
