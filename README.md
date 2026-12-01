@@ -41,10 +41,10 @@
 
 <!--START_SECTION:activity-->
 - 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- ❗ Opened issue [#1050](https://github.com/libracoder/kiri/issues/1050) in [libracoder/kiri](https://github.com/libracoder/kiri)
-- ❗ Opened issue [#1049](https://github.com/libracoder/kiri/issues/1049) in [libracoder/kiri](https://github.com/libracoder/kiri)
-- 💪 Opened PR [#563](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- ⭐ Starred [rsaturns/backuparr](https://github.com/rsaturns/backuparr)
+- 🔨 Pushed 1 commit(s) to [marscontrol-dot-dev/unraid-mars-agent](https://github.com/marscontrol-dot-dev/unraid-mars-agent)
+- 💪 Opened PR [#569](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- 💪 Opened PR [#568](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- 💪 Opened PR [#567](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
