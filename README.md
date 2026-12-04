@@ -40,11 +40,11 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - 🔨 Pushed 1 commit(s) to [marscontrol-dot-dev/unraid-mars-agent](https://github.com/marscontrol-dot-dev/unraid-mars-agent)
+- 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- 🔨 Pushed 1 commit(s) to [Almu-boop/RaceIQ](https://github.com/Almu-boop/RaceIQ)
 - ⭐ Starred [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)
 - ❗ Opened issue [#3230](https://github.com/MapleTechLabs/maple/issues/3230) in [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple)
-- ❗ Opened issue [#3229](https://github.com/MapleTechLabs/maple/issues/3229) in [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
