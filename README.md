@@ -42,9 +42,9 @@
 <!--START_SECTION:activity-->
 - 🔨 Pushed 1 commit(s) to [marscontrol-dot-dev/unraid-mars-agent](https://github.com/marscontrol-dot-dev/unraid-mars-agent)
 - 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- ❗ Opened issue [#1211](https://github.com/libracoder/kiri/issues/1211) in [libracoder/kiri](https://github.com/libracoder/kiri)
 - 🔨 Pushed 1 commit(s) to [Almu-boop/RaceIQ](https://github.com/Almu-boop/RaceIQ)
 - ⭐ Starred [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)
-- ❗ Opened issue [#3230](https://github.com/MapleTechLabs/maple/issues/3230) in [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
