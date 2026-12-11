@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/Snazzie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=480&lines=Software+engineer+%26+startup+builder;Building+cloudcat.dev+%F0%9F%90%B1;Building+lunarportfolio+%F0%9F%8C%99;Data+aggregation+%2B+visualisation%2C+always" alt="Typing intro" /></a>
+  <a href="https://github.com/Snazzie"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=480&lines=Software+engineer+%26+startup+builder;Building+cloudcat.dev+%F0%9F%90%B1;Building+lunarportfolio+%F0%9F%8C%99;Building+getraceiq.com+%F0%9F%8F%8E%EF%B8%8F;Data+aggregation+%2B+visualisation%2C+always" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ### 🚀 What I'm up to
 
-- 💼 Building my startups — **[cloudcat.dev](https://cloudcat.dev)** and **[lunarportfolio](https://lunarportfolio.com)**
+- 💼 Building my startups — **[cloudcat.dev](https://cloudcat.dev)**, **[lunarportfolio](https://lunarportfolio.com)** and **[getraceiq.com](https://getraceiq.com)**
 - 🌱 Learning how to build and run a startup, one mistake at a time
 - 💬 Ask me about data aggregation, visualisation, or shipping side projects
 - ⚡ Fun fact: literally **all** my projects end up being data aggregation + visualisation. Can't escape it.
