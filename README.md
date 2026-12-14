@@ -40,11 +40,10 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 💪 Opened PR [#633](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 💪 Opened PR [#632](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- ❗ Opened issue [#635](https://github.com/SpeedHQ/RaceIQ/issues/635) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - 🔨 Pushed 1 commit(s) to [marscontrol-dot-dev/unraid-mars-agent](https://github.com/marscontrol-dot-dev/unraid-mars-agent)
-- 🔨 Pushed 1 commit(s) to [Snazzie/Snazzie](https://github.com/Snazzie/Snazzie)
+- 💪 Opened PR [#633](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
