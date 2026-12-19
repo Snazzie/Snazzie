@@ -40,11 +40,11 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 💪 Opened PR [#661](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- 🔨 Pushed 1 commit(s) to [SpeedHQ/raceiq-voices](https://github.com/SpeedHQ/raceiq-voices)
+- 💪 Opened PR [#661](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
 - 🚀 Released [voice-packs-v3.1.3](https://github.com/SpeedHQ/raceiq-voices/releases/tag/voice-packs-v3.1.3) in [SpeedHQ/raceiq-voices](https://github.com/SpeedHQ/raceiq-voices)
 - 🚀 Released [voice-packs-v3.1.2](https://github.com/SpeedHQ/raceiq-voices/releases/tag/voice-packs-v3.1.2) in [SpeedHQ/raceiq-voices](https://github.com/SpeedHQ/raceiq-voices)
-- 🚀 Released [voice-packs-v3.1.1](https://github.com/SpeedHQ/raceiq-voices/releases/tag/voice-packs-v3.1.1) in [SpeedHQ/raceiq-voices](https://github.com/SpeedHQ/raceiq-voices)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
