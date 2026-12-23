@@ -40,11 +40,11 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed 1 commit(s) to [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 💪 Opened PR [#682](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 🔨 Pushed 1 commit(s) to [SpeedHQ/raceiq-fixtures](https://github.com/SpeedHQ/raceiq-fixtures)
-- 💪 Opened PR [#681](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
-- 🔨 Pushed 1 commit(s) to [dedeco-carrera/RaceIQ](https://github.com/dedeco-carrera/RaceIQ)
+- 💪 Opened PR [#685](null) in [SpeedHQ/RaceIQ](https://github.com/SpeedHQ/RaceIQ)
+- 🚀 Released [v0.3.2](https://github.com/Snazzie/omp-local-spotlight-ranking/releases/tag/v0.3.2) in [Snazzie/omp-local-spotlight-ranking](https://github.com/Snazzie/omp-local-spotlight-ranking)
+- 🚀 Released [v0.3.1](https://github.com/Snazzie/omp-local-spotlight-ranking/releases/tag/v0.3.1) in [Snazzie/omp-local-spotlight-ranking](https://github.com/Snazzie/omp-local-spotlight-ranking)
+- 🚀 Released [v0.3.0](https://github.com/Snazzie/omp-local-spotlight-ranking/releases/tag/v0.3.0) in [Snazzie/omp-local-spotlight-ranking](https://github.com/Snazzie/omp-local-spotlight-ranking)
+- 🚀 Released [v0.2.0](https://github.com/Snazzie/omp-local-spotlight-ranking/releases/tag/v0.2.0) in [Snazzie/omp-local-spotlight-ranking](https://github.com/Snazzie/omp-local-spotlight-ranking)
 <!--END_SECTION:activity-->
 
 ### 📊 GitHub Stats
